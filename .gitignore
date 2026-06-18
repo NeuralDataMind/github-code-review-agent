@@ -1,0 +1,46 @@
+# Root virtual environment
+.venv/
+
+# GitHub self-hosted runner
+actions-runner/
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env files / secrets
+.env
+*.env
+local-code-review-agent/.env
+
+# Local generated data
+local-code-review-agent/data/sqlite/
+local-code-review-agent/data/vectors/
+
+# Generated reports
+local-code-review-agent/reports/
+local-code-review-agent/github/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python test/cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/

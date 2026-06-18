@@ -1,0 +1,14 @@
+python-dotenv
+pydantic
+
+langchain
+langchain-core
+langchain-google-genai
+langchain-groq
+langchain-chroma
+langgraph
+chromadb
+
+rich
+
+pyyaml
